@@ -325,7 +325,7 @@ if(still){draw(0);addEventListener('resize',()=>draw(0))}else{
  requestAnimationFrame(function f(n){requestAnimationFrame(f);reveal();if(!seen){prev=0;return}
   const dt=prev?n-prev:16;prev=n;p+=(target()-p)*(1-Math.exp(-dt/110));if(Math.abs(target()-p)<1e-4)p=target();cx+=(mx-cx)*.05;cy+=(my-cy)*.05;
   // lower the resolution if this device can't keep up
-  if(dt<200){slow=slow*.95+(dt>27?1:0)*.05;if(slow>.6&&q>.5){q-=.15;slow=0}}
+  if(dt<200){slow=slow*.95+(dt>38?1:0)*.05;if(slow>.6&&q>.5){q-=.15;slow=0}}
   text();draw(n)});
 }
 window.__story={set:v=>{p=v;text();draw(4000)}};
