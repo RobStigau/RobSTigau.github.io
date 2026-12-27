@@ -38,6 +38,8 @@ nav{display:flex;gap:inherit}#mb{display:none;min-height:44px;min-width:44px;pad
 #top::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,#000 2%,#0000 34%)}#top>*{z-index:2}#top .hero{z-index:0}
 .who{position:absolute;left:var(--g);top:66px;font-size:clamp(17px,1.3vw,20px);line-height:1.35;color:#d6d6d6;max-width:30ch}
 @media(max-width:820px){.hero{width:136vw;right:-24vw;top:31%}.who{top:64px}}
+@media(min-width:521px) and (max-width:820px){.hero{width:min(88vw,720px);right:-2vw;top:37%}}
+@media(min-width:821px) and (max-width:1200px){.hero{top:41%}}
 </style>
 <header><a class="n" href="#top">Robert Tigau</a><button id="mb" aria-expanded="false" aria-controls="nv">Menu</button><nav id="nv" aria-label="Main"><a href="#rover">Rover</a><a href="#clock">Alarm clock</a><a href="#world">Software</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
 <main>
